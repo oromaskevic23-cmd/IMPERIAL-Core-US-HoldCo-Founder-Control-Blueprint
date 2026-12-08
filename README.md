@@ -104,3 +104,7 @@ Do not commit credentials, proprietary source or unapproved security data.
 **Alexander Romaskevich — RomaskevicH.** Founder • Owner • CEO of IMPERIAL Core. Architect / Final Architectural Decision Authority. **HANTER — AI Command Center.** These are project roles; this blueprint still does not establish incorporation or issuance.
 
 [Current public identity](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd) · [Canonical public project registry](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/FOUNDER_PUBLIC_PROJECT_REGISTRY_20261031.md) · [Dated flagship engineering evidence](https://github.com/oromaskevic23-cmd/oromaskevic23-cmd/blob/main/docs/ENGINEERING_DUE_DILIGENCE_20261109.md).
+
+## Official IMPERIAL Core links
+
+[Official IMPERIAL Core website](https://oromaskevic23-cmd.github.io/oromaskevic23-cmd/imperial-core/) · [Founder on GitHub](https://github.com/oromaskevic23-cmd) · [IMPERIAL Core on Hugging Face](https://huggingface.co/IMPERIAL-Core)
